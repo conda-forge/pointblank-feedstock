@@ -1,6 +1,6 @@
 context:
   name: pointblank
-  version: "1.4.0"
+  version: "1.5.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pointblank/pointblank-${{ version }}.tar.gz
-  sha256: 7c980319d2f64c5e06cc34e94c6ecc6953d8445af1910511b3820c08b714017b
+  sha256: 87d8d0dc48f044624e5b59e45f2b6bd336be34b4f2f612b5cd33bea227d11dbf
 
 build:
   number: 0
